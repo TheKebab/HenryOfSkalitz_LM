@@ -1,0 +1,9 @@
+[project]
+name = "advancedcomputergraphics"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "chromadb>=1.5.9",
+    "gradio>=6.32.0",
+    "openai>=3.51.0",
+]
